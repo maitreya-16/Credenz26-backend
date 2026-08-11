@@ -1,6 +1,8 @@
 # Credenz26 Backend
 
 Backend API for Credenz26 event management system built with Express.js, TypeScript, and PostgreSQL.
+---
+Website - https://www.credenz.co.in/
 
 ## Features
 
@@ -153,7 +155,3 @@ npx prisma migrate deploy
 ```bash
 npx prisma studio
 ```
-
-## License
-
-ISC
